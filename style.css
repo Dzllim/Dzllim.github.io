@@ -130,7 +130,6 @@ dt { font-weight: 600; }
 .story > .sub { font-size: 1.15rem; margin-top: .35rem; }
 .story dl { display: grid; grid-template-columns: 11rem minmax(0, 62ch); gap: 1.35rem 1.75rem; margin-top: 2rem; }
 .story dd p + p { margin-top: .75rem; }
-.better { font-size: 1.3rem; line-height: 1.45; font-weight: 600; letter-spacing: -.01em; }
 .shots { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 24rem), 1fr)); gap: 1.25rem; margin-top: 2.25rem; }
 @media screen and (min-width: 901px) { .shots:has(> :nth-child(3):last-child) { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 figure img { display: block; width: 100%; height: auto; border-radius: 18px; }
