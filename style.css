@@ -208,3 +208,8 @@ footer a { color: var(--ink); }
 
 /* Longer stories under a section heading */
 section > h2 + p ~ p { max-width: 65ch; margin-top: 1rem; }
+
+/* A feature with a wide group photo */
+.feature.wide { grid-template-columns: minmax(0, 1fr); margin-top: 1.25rem; }
+.feature.wide p { max-width: 65ch; }
+.feature.wide figure, .feature.wide img { height: auto; min-height: 0; }
