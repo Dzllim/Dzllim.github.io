@@ -1,4 +1,4 @@
-@font-face { font-family: "Schibsted Grotesk"; src: url("fonts/schibsted.woff2") format("woff2"); font-weight: 400 900; font-display: swap; }
+@font-face { font-family: "Schibsted Grotesk"; src: url("schibsted.woff2") format("woff2"); font-weight: 400 900; font-display: swap; }
 :root { --ink: #121316; --board: #121316; --flap: #26282e; --soft: #5a5f68; --line: #e3e5e8; --pale: #f3f4f6; --amber: #ffb800; --green: #1b9a5e; --blue: #3a6ff0; --draft: #bfe0ff; --wrap: 68rem; }
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; scroll-padding-top: 6rem; }
