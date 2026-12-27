@@ -213,3 +213,7 @@ section > h2 + p ~ p { max-width: 65ch; margin-top: 1rem; }
 .feature.wide { grid-template-columns: minmax(0, 1fr); margin-top: 1.25rem; }
 .feature.wide p { max-width: 65ch; }
 .feature.wide figure, .feature.wide img { height: auto; min-height: 0; }
+
+/* A photo inside a list row */
+.rowpic { margin-top: 1.25rem; }
+.rowpic img { width: 100%; height: auto; }
